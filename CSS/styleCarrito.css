@@ -1,0 +1,30 @@
+body {
+    background-color: #1E1E1E; 
+}
+
+.navbar {
+    background: #3a52c8;
+    padding: 7px 0; 
+    border-bottom: 2px solid #3a52c8; 
+}
+
+.navbarText {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: #4b6bfb; 
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+    color: white !important; 
+}
+
+.navbarText:hover {
+    background: #3a52c8;
+}
+
+
+.navbar-brand {
+    color: white !important;
+}
